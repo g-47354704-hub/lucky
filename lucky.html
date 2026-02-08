@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>新年幸运号码</title>
+<style>
+    body {
+        font-family: "Microsoft YaHei", Arial, sans-serif;
+        text-align: center;
+        background: linear-gradient(#fff2cc, #ffffff);
+        padding-top: 90px;
+    }
+    h1 {
+        font-size: 38px;
+        color: #c00000;
+        margin-bottom: 20px;
+    }
+    .number {
+        font-size: 60px;
+        font-weight: bold;
+        color: #b8860b;
+        letter-spacing: 10px;
+        margin: 30px 0;
+    }
+    .wish {
+        font-size: 22px;
+        color: #444;
+    }
+    .note {
+        margin-top: 25px;
+        font-size: 18px;
+        color: #666;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎊 新年吉祥 🎊</h1>
+
+<div class="number" id="luckyNumber"></div>
+
+<div class="wish">
+    恭喜发财 · 万事如意 · 福星高照
+</div>
+
+<div class="note">
+    扫得吉号 · 喜迎新年 😊
+</div>
+
+<script>
+function generateLuckyNumber() {
+    let number = "";
+    for (let i = 0; i < 4; i++) {
+        number += Math.floor(Math.random() * 10);
+    }
+    document.getElementById("luckyNumber").innerText = number;
+}
+
+generateLuckyNumber();
+</script>
+
+</body>
+</html>
